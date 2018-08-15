@@ -4,7 +4,8 @@
 
 ## Setup your public key
 	$ssh-keygen
-	This will generate your private&public key under ~/.ssh/id_rsa  ~/.ssh/id_rsa.pub (linux and macOS)
+	This will generate your private&public key under ~/.ssh/id_rsa 
+	 ~/.ssh/id_rsa.pub (linux and macOS)
 	$cat ~/.ssh/id_rsa.pub
 	from gerrit account "Settings---->SSH Public Keys" to add your public key content
 
@@ -25,9 +26,10 @@
 	$cd nuttx/configs/nrf52832_dk
 	$make distclean
 	$make nsh
-	Finally, it will generate nuttx , nuttx.hex, nuttx.bin under nuttx directory
-	nuttx is the elf format output file, nuttx.bin is the binary output, nuttx.hex is 
-	intel hex format binary output. You can flash nuttx.bin or nuttx.hex into develop board.
+	Finally, it will generate nuttx , nuttx.hex, nuttx.bin under 
+	nuttx directory nuttx is the elf format output file, nuttx.bin is 
+	the binary output, nuttx.hex is intel hex format binary output. 
+	You can flash nuttx.bin or nuttx.hex into develop board.
 
 ## Flash binary into develop board
 	$nrfjprog -e
@@ -35,4 +37,5 @@
 	$nrfjprog --program nuttx.hex
 	This command will program binary into nrf52xxx internal flash
 	$nrfjprog -r
-	This command will reset develop board , it you connect uart, there is output debug info.
+	This command will reset develop board , it you connect uart, 
+	there is output debug info.
