@@ -2,3 +2,5 @@
 [zDK Linux Environment Setup Guide](https://github.com/zglue/zglue_doc/wiki/zDK-Linux-Environment-Setup-Guide)
 
 [zDK Mac Environment Setup Guide](https://github.com/zglue/zglue_doc/wiki/zDK-Mac-Environment-Setup-Guide)
+
+[zDK Code  Workspace Setup Guide(Internal Usage)](https://github.com/zglue/zglue_doc/wiki/Internal-how-to-checkout-zDK-source-code-and-compile)
