@@ -14,6 +14,7 @@ http://101.132.142.37:14586/#/q/status:open
 	   and excute the clone command in terminal
 	$git clone ssh://**zglue**@101.132.142.37:30149/nuttx && scp -p -P 30149  \
 	 **zglue**@101.132.142.37:hooks/commit-msg nuttx/.git/hooks/
+	the "**zglue**" is example , you should use your real account
 	3. same way as step 1&2 to clone nuttx_apps
 	$mv nuttx_apps   apps
 
