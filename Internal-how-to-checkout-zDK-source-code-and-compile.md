@@ -1,6 +1,6 @@
-# Contact with CI team to create your Gerrit & Jenkins account
-Verify your account by gerrit link
-http://101.132.142.37:14586/#/q/status:open
+	Contact with CI team to create your Gerrit & Jenkins account
+	Verify your account by gerrit link
+	http://101.132.142.37:14586/#/q/status:open
 
 ## Setup your public key
 	$ssh-keygen
