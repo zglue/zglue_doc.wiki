@@ -25,4 +25,5 @@
 		nsh> ls -l /tmp
 		/tmp:
 		 -rwxrwxrwx    2234 guide.txt
-	7. if fail, please try to disconnect uart firstly , then reboot dev board and repeat step 1~6
+	7. if fail, please try to disconnect uart firstly , 
+	   then reboot dev board and repeat step 1~6
