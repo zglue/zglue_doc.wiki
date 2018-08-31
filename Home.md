@@ -8,3 +8,5 @@
 [IDE Debug Setup Guide](https://github.com/zglue/zglue_doc/wiki/How-to-create-IDE-project-for-run-time-debug)
 
 [Z-modem File Transfer between Dev board & PC](https://github.com/zglue/zglue_doc/wiki/Z-modem-Transfer-File-between-dev-board-and-PC)
+
+[zDK Virtual Machine Setup Guide](https://github.com/zglue/zglue_doc/wiki/zDK-Virtual-Machine-Setup-Guide)
