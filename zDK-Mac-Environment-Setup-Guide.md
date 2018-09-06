@@ -21,7 +21,7 @@ Please install brew firstly by yourself.
 	$echo "export PATH=$PATH:/opt/mergehex:/opt/nrfjprog" >> ~/.bash_profile
 
 
-# setup kconfig-mconf environment
+# setup kconfig-mconf environment (not needed by normal customer? -Hao)
 	download kconfig-frontends-4.11.0.1.tar.bz2 from http://ymorin.is-a-geek.org/projects/kconfig-frontends
 	$tar -xvf kconfig-frontends-4.11.0.1.tar.bz2
 	$cd kconfig-frontends-4.11.0.1
