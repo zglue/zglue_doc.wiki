@@ -26,6 +26,7 @@
 	$cd nuttx/configs/nrf52832_dk
 	$make distclean
 	$make nsh
+	### Comment:
 	Finally, it will generate nuttx , nuttx.hex, nuttx.bin under 
 	nuttx directory nuttx is the elf format output file, nuttx.bin is 
 	the binary output, nuttx.hex is intel hex format binary output. 
