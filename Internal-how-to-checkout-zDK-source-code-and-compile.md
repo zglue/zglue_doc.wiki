@@ -26,7 +26,10 @@
 	$cd nuttx/configs/nrf52832_dk
 	$make distclean
 	$make nsh
-### Comment:
+	Comment:
+	  The default config is for Linux , if you build from MAC or Window PC,
+	  please make sure you had select the right Build Host Platform from
+	  menuconfig (Build Setup ---> Build Host Platform)
 	Finally, it will generate nuttx , nuttx.hex, nuttx.bin under 
 	nuttx directory nuttx is the elf format output file, nuttx.bin is 
 	the binary output, nuttx.hex is intel hex format binary output. 
