@@ -30,7 +30,7 @@ Please install brew firstly by yourself.
 	$make
 	$make install
 	Comment:
-	  if there is compiling error , please modify the line of file libs/parser/hconf.gperf  from
+	  if there is compiling error , please modify the line 12 of file libs/parser/hconf.gperf  from
 	    static const struct kconf_id *kconf_id_lookup(register const char *str, register GPERF_LEN_TYPE len);
 	  to
 	    static const struct kconf_id *kconf_id_lookup(register const char *str, register size_t len);
