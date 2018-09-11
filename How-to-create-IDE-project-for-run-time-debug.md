@@ -28,8 +28,9 @@
 		$(ProjectDir)
 		$(ProjectDir)/audio
 		$(ProjectDir)/arch/arm/src
-		$(ProjectDir)/arch/arm/chip
+		$(ProjectDir)/arch/arm/src/chip
 		$(ProjectDir)/binfmt
+		$(ProjectDir)/configs
 		$(ProjectDir)/configs/nrf52832_dk
 		$(ProjectDir)/crypto
 		$(ProjectDir)/drivers
@@ -45,5 +46,7 @@
 		$(ProjectDir)/wireless
 		$(ProjectDir)/../apps
 		$(ProjectDir)/external/mcuboot
+		$(ProjectDir)/external/mbedtls
+		$(ProjectDir)/external/nimble
 		$(ProjectDir)/external/systemview
 ![search path option](https://github.com/zglue/zglue_doc/blob/master/debug_option/searh_path_option.png)
