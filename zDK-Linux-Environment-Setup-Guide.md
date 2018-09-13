@@ -36,6 +36,10 @@ $sudo apt install gcc vim-gnome git
 	$sudo apt install srecord
 	$sudo apt install python-pip  python3-pip
 	$pip3 install cryptography intelhex
+	Comment:
+	  If you have issue when doing ./sign_img.h as below errors, please uninstall cryptography 
+	  firstly , then re-install by pip3 again.
+		AttributeError: '_RSAPrivateKey' object has no attribute 'sign'
 
 # setup kconfig-mconf environment
 	download kconfig-frontends-4.11.0.1.tar.bz2 from http://ymorin.is-a-geek.org/projects/kconfig-frontends
