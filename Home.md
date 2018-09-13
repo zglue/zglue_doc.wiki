@@ -10,3 +10,5 @@
 [Z-modem File Transfer between Dev board & PC](https://github.com/zglue/zglue_doc/wiki/Z-modem-Transfer-File-between-dev-board-and-PC)
 
 [zDK Virtual Machine Setup Guide](https://github.com/zglue/zglue_doc/wiki/zDK-Virtual-Machine-Setup-Guide)
+
+[zDK Bootloader User Guide](https://github.com/zglue/zglue_doc/wiki/zDK-bootloader-User-Guide)
