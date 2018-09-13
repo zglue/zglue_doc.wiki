@@ -8,6 +8,13 @@
 	Limited:
 	1. When the second image is located in external spi memory , please make sure the
 	   sector size is equal to internal flash erase sector size.
+	Comment:
+	1. the CONFIG_MCUBOOT_APP_IMAGE_OFFSET of bootloader config should be equal with 
+	   CONFIG_FLASH_ORIGIN of app_nsh config;
+	2. the CONFIG_MCUBOOT_APP_IMAGE_MAX_SIZE of bootloader config should be equal with
+	   CONFIG_FLASH_LENGTH of app_nsh config;
+	3. the MCUBOOT_SECOND_IMAGE_INTERNAL or MCUBOOT_SECOND_IMAGE_QSPI will select the
+	   second image location;
 
 ## Image Build
 	1. build bootloader
