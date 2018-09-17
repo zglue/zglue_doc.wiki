@@ -1,4 +1,3 @@
-[toc]
 
 # Summary
 	zDK bootloader is based on mcuboot & mbedtls library. Now the feature included:
