@@ -1,3 +1,5 @@
+[toc]
+
 # Summary
 	zDK bootloader is based on mcuboot & mbedtls library. Now the feature included:
 	1. booting an application from internal flash;
