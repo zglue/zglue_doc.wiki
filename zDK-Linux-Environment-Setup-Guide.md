@@ -3,7 +3,7 @@ Win-10 or Win-7 or native Ubuntu-Linux
 hardware: 16G RAM
 
 # setup development tools
-$sudo apt install gcc vim-gnome git
+	$sudo apt install gcc vim-gnome git
 
 # setup cross-compiler tools
 	$sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa
