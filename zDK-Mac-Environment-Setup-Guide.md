@@ -8,7 +8,7 @@ Please install brew firstly by yourself.
 	$sudo tar -xvf gcc-arm-none-eabi-7-2018-q2-update-mac.tar.bz2 -C /opt/local
 	$cd  /opt/local/
 	$sudo ln -s gcc-arm-none-eabi-7-2018-q2-update  gcc-arm-none-eabi
-	$echo "$PATH:/opt/local/gcc-arm-none-eabi/bin"  >> ~/.bash_profile 
+	$echo "export PATH=$PATH:/opt/local/gcc-arm-none-eabi/bin"  >> ~/.bash_profile 
 	$arm-none-eabi-gcc --version
 	make sure the arm-none-eabi-gcc version is >= 7.2
 
