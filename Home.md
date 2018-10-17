@@ -5,7 +5,7 @@
 
 [zDK Code  Workspace Setup Guide(Internal Usage)](https://github.com/zglue/zglue_doc/wiki/Internal-how-to-checkout-zDK-source-code-and-compile)
 
-[zDK Chicago Dev Kit quick start guide](https://github.com/zglue/zglue_doc/wiki/zDK_Chicago_Devkit_Quickstart_Guide.md)
+[zDK Chicago Dev Kit quick start guide](https://github.com/zglue/zglue_doc/wiki/zDK_Chicago_Devkit_Quickstart_Guide)
 
 [IDE Debug Setup Guide](https://github.com/zglue/zglue_doc/wiki/How-to-create-IDE-project-for-run-time-debug)
 
