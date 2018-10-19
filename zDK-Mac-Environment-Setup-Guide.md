@@ -50,7 +50,7 @@ _http://ymorin.is-a-geek.org/projects/kconfig-frontends_
 	    static const struct kconf_id *kconf_id_lookup(register const char *str, register size_t len);
 
 
-# Alternative way to run everything in bash without opening up web browser.
+# Alternative way to run everything in bash without opening up web browser. (copy following command to a .sh file and source it, this wiki cannot load attachments)
 	brew install git
 
 	brew install wget
