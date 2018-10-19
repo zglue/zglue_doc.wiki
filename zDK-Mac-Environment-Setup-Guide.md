@@ -3,7 +3,8 @@ Please install brew firstly by yourself.
 	$brew install git
 
 # setup cross-compiler tools
-	download Mac version gcc cross compiler from https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads
+	download Mac version gcc cross compiler from 
+	https://developer.arm.com/open-source/gnu-toolchain/gnu-rm/downloads
 	$sudo mkdir -p /opt/local
 	$sudo tar -xvf gcc-arm-none-eabi-7-2018-q2-update-mac.tar.bz2 -C /opt/local
 	$cd  /opt/local/
@@ -14,15 +15,17 @@ Please install brew firstly by yourself.
 	make sure the arm-none-eabi-gcc version is >= 7.2
 
 # setup debug environment (J-Link , Embedded Studio)
-	download emStudio of macOS version from https://www.segger.com/downloads/embedded-studio/
-	install embedded Studio
-	download J-Link of macOS version from: https://www.segger.com/downloads/jlink/
-	install J-Link software
-	download SystemView of macOS version https://www.segger.com/products/development-tools/systemview/
-	install SystemView software
-
-	download nRF5x-Command-Line-Tools-OSX  from https://www.nordicsemi.com/eng/Products/nRF52840
-	$sudo tar -xvf  nRF5x-Command-Line-Tools_9_7_3_OSX.tar  -C /opt/
+	download emStudio of macOS version from below link and install it
+	https://www.segger.com/downloads/embedded-studio/
+	download J-Link of macOS version from below link and install it
+	https://www.segger.com/downloads/jlink/
+	download SystemView of macOS version from below link and install it 
+	https://www.segger.com/products/development-tools/systemview/
+	
+	download nRF5x-Command-Line-Tools-OSX from below link
+	[Nordic Command Line Tool for OSX](https://www.nordicsemi.com/eng/Products/nRF52840)
+	$sudo tar -xvf  nRF-Command-Line-Tools_9_8_0_OSX.tar  -C /opt/
+	#Comment: maybe the nRF5x-Command-Line-Tools-OSX version had been updated, follow the latest.
 	$echo "export PATH=$PATH:/opt/mergehex:/opt/nrfjprog" >> ~/.bash_profile
 	$source ~/.bash_profile
 
