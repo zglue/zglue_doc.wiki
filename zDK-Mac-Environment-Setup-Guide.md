@@ -1,5 +1,5 @@
-**## Please install brew firstly by yourself.**
-**## Please make sure your account has administrator privilege.**
+## **Please install brew firstly by yourself.**
+## **Please make sure your account has administrator privilege.**
 # setup development tools
 	$brew install git
 
