@@ -1,6 +1,4 @@
-## **Please install brew firstly by yourself.**
-## **Please make sure your account has administrator privilege.**
-
+Please install brew firstly by yourself. 
 # setup development tools
 	$brew install git
 
@@ -18,21 +16,26 @@
 
 # setup debug environment (J-Link , Embedded Studio)
 	download emStudio of macOS version from below link and install it
-	https://www.segger.com/downloads/embedded-studio/
+_https://www.segger.com/downloads/embedded-studio/_
+
 	download J-Link of macOS version from below link and install it
-	https://www.segger.com/downloads/jlink/
+_https://www.segger.com/downloads/jlink/_
+
 	download SystemView of macOS version from below link and install it 
-	https://www.segger.com/products/development-tools/systemview/
+_https://www.segger.com/products/development-tools/systemview/_
 	
 	download nRF5x-Command-Line-Tools-OSX from below link
-	[Nordic Command Line Tool for OSX](https://www.nordicsemi.com/eng/Products/nRF52840)
+_https://www.nordicsemi.com/eng/Products/nRF52840_
+
 	$sudo tar -xvf  nRF-Command-Line-Tools_9_8_0_OSX.tar  -C /opt/
 	#Comment: maybe the nRF5x-Command-Line-Tools-OSX version had been updated, follow the latest.
 	$echo "export PATH=$PATH:/opt/mergehex:/opt/nrfjprog" >> ~/.bash_profile
 	$source ~/.bash_profile
 
 # setup kconfig-mconf environment
-	download kconfig-frontends-4.11.0.1.tar.bz2 from http://ymorin.is-a-geek.org/projects/kconfig-frontends
+	download kconfig-frontends-4.11.0.1.tar.bz2 from below link
+_http://ymorin.is-a-geek.org/projects/kconfig-frontends_
+
 	$tar -xvf kconfig-frontends-4.11.0.1.tar.bz2
 	$cd kconfig-frontends-4.11.0.1
 	$brew install flex bison gperf
