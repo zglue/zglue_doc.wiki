@@ -66,10 +66,8 @@ _http://ymorin.is-a-geek.org/projects/kconfig-frontends_
 	cd -
 	wget https://www.segger.com/downloads/embedded-studio/EmbeddedStudio_ARM_Mac
 	mv EmbeddedStudio_ARM_Mac EmbeddedStudio_ARM_Mac.dmg
-	hdiutil mount EmbeddedStudio_ARM_Mac.dmg
-	open /Volumes/SEGGER\ Embedded\ Studio\ for\ ARM\ 3.52a\ Install/Install\ SEGGER\ Embedded\ Studio\ for\ ARM\ 3.52a.pkg 
-	hdiutil unmount /Volumes/SEGGER\ Embedded\ Studio\ for\ ARM\ 3.52a\ Install/
-
+	open EmbeddedStudio_ARM_Mac.dmg
+	
 	wget --post-data="accept_license_agreement=accepted&submit=Download+software" https://www.segger.com/downloads/jlink/JLink_MacOSX.pkg
 	open JLink_MacOSX.pkg
 
