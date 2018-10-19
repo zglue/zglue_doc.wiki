@@ -48,3 +48,45 @@ _http://ymorin.is-a-geek.org/projects/kconfig-frontends_
 	    static const struct kconf_id *kconf_id_lookup(register const char *str, register GPERF_LEN_TYPE len);
 	  to
 	    static const struct kconf_id *kconf_id_lookup(register const char *str, register size_t len);
+
+
+# Alternative way to run everything in bash without opening up web browser.
+brew install git
+
+brew install wget
+wget https://developer.arm.com/-/media/Files/downloads/gnu-rm/7-2018q2/gcc-arm-none-eabi-7-2018-q2-update-mac.tar.bz2
+sudo mkdir -p /opt/local
+sudo tar -xvf gcc-arm-none-eabi-7-2018-q2-update-mac.tar.bz2 -C /opt/local
+cd  /opt/local/
+sudo ln -s gcc-arm-none-eabi-7-2018-q2-update  gcc-arm-none-eabi
+echo "export PATH=$PATH:/opt/local/gcc-arm-none-eabi/bin"  >> ~/.bash_profile
+source ~/.bash_profile
+arm-none-eabi-gcc --version
+
+cd -
+wget https://www.segger.com/downloads/embedded-studio/EmbeddedStudio_ARM_Mac
+mv EmbeddedStudio_ARM_Mac EmbeddedStudio_ARM_Mac.dmg
+open EmbeddedStudio_ARM_Mac.dmg
+
+wget --post-data="accept_license_agreement=accepted&submit=Download+software" https://www.segger.com/downloads/jlink/JLink_MacOSX.pkg
+open JLink_MacOSX.pkg
+
+wget https://www.segger.com/downloads/free-utilities/systemview_mac_pkg
+mv systemview_mac_pkg systemview_mac.pkg
+open systemview_mac.pkg
+
+wget https://www.nordicsemi.com/eng/nordic/download_resource/58855/22/51025804/99977
+mv 99977 nRF-Command-Line-Tools_9_8_0_OSX.tar
+sudo tar -xvf  nRF-Command-Line-Tools_9_8_0_OSX.tar  -C /opt/
+echo "export PATH=$PATH:/opt/mergehex:/opt/nrfjprog" >> ~/.bash_profile
+source ~/.bash_profile
+
+wget http://ymorin.is-a-geek.org/download/kconfig-frontends/kconfig-frontends-4.11.0.1.tar.bz2
+tar -xvf kconfig-frontends-4.11.0.1.tar.bz2
+cd kconfig-frontends-4.11.0.1
+brew install flex bison gperf
+./configure
+sed -i -e 's/GPERF_LEN_TYPE/size_t/g' libs/parser/hconf.gperf
+make
+sudo make install
+
