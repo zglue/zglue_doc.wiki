@@ -66,14 +66,16 @@ _http://ymorin.is-a-geek.org/projects/kconfig-frontends_
 	cd -
 	wget https://www.segger.com/downloads/embedded-studio/EmbeddedStudio_ARM_Mac
 	mv EmbeddedStudio_ARM_Mac EmbeddedStudio_ARM_Mac.dmg
-	open EmbeddedStudio_ARM_Mac.dmg
+	sudo hdiutil mount EmbeddedStudio_ARM_Mac.dmg
+        sudo installer -package /Volumes/SEGGER\ Embedded\ Studio\ for\ ARM\ 3.52a\ Install/Install\ SEGGER\ Embedded\ Studio\ for\ ARM\ 3.52a.pkg -target /
+        sudo hdiutil unmount /Volumes/SEGGER\ Embedded\ Studio\ for\ ARM\ 3.52a\ Install/
 	
 	wget --post-data="accept_license_agreement=accepted&submit=Download+software" https://www.segger.com/downloads/jlink/JLink_MacOSX.pkg
-	open JLink_MacOSX.pkg
+	sudo installer -package JLink_MacOSX.pkg -target /
 
 	wget https://www.segger.com/downloads/free-utilities/systemview_mac_pkg
 	mv systemview_mac_pkg systemview_mac.pkg
-	open systemview_mac.pkg
+	sudo installer -package systemview_mac.pkg -target /
 
 	wget https://www.nordicsemi.com/eng/nordic/download_resource/58855/22/51025804/99977
 	mv 99977 nRF-Command-Line-Tools_9_8_0_OSX.tar
