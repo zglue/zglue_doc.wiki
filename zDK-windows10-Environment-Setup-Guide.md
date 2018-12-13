@@ -3,25 +3,25 @@
     windows 10 > certain version.  To run it on earlier windows version, you will need to run 
     cygwin instead.  Support can be available upon requests with detailed system information.
 
-## Install windows developer environment
-    Bash on Windows10
-    Enable bash
-    Install ubuntu
+# Install windows developer environment
+## Bash on Windows10
+## Enable bash
+## Install ubuntu
  
-## In console, setup development tool
+# In console, setup development tool
     $sudo apt-get update
     $sudo apt update
     $sudo apt install gcc vim-gnome git
     You may see a lot of error messages if you don’t update your apt-get and apt.
 
-## Setup cross-compilation tools
+# Setup cross-compilation tools
     $sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa
     $sudo apt-get update
     $sudo apt-get install gcc-arm-embedded
     $arm-none-eabi-gcc --version
     make sure the arm-none-eabi-gcc version  >= 7.2
 
-## Setup debug environment (J-link, Embedded Studio)
+# Setup debug environment (J-link, Embedded Studio)
     download windows version J-Link driver from https://www.segger.com/downloads/jlink
         install with default settings
     download windows version Segger Embedded Studio from https://www.segger.com/downloads/embedded-studio
@@ -34,7 +34,7 @@
         After you installing visual c++, a restart button will popup, DON’T RESTART
         After nRF command line tool is installed, restart.
 
-## Setup python environment (for secure-boot signature only)
+# Setup python environment (for secure-boot signature only)
     In cmd window, enter bash first:
     C:\Users\zglue>bash
     zglue@DESKTOP-8CGAG4O:/mnt/c/Users/zglue$
@@ -47,7 +47,7 @@
 pip3 install cryptography
         AttributeError: '_RSAPrivateKey' object has no attribute 'sign'
 
-## Setup kconfig-mconf environment
+# Setup kconfig-mconf environment
     download kconfig-frontends-4.11.0.1.tar.bz2 from http://ymorin.is-a-geek.org/projects/kconfig-frontends
     $cd /mnt/c/Uers/<user>/Downloads
     $tar -xvf kconfig-frontends-4.11.0.1.tar.bz2
