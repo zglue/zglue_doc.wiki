@@ -5,9 +5,15 @@
 
 # Install windows developer environment
 ## Bash on Windows10
+    setting -> update & security -> for developers. Select the developer mode
 ## Enable bash
+    In setting, search for windows features
+    Select "Windows subsystem for linux" 
 ## Install ubuntu
- 
+    run "cmd" in windows
+    in console, type bash and enter
+    When prompted, enter y 
+
 # In console, setup development tool
     $sudo apt-get update
     $sudo apt update
