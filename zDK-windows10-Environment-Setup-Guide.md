@@ -1,7 +1,7 @@
 # zGlue cross-platform development environment
     Running zGlue toolchain SDK is basically let windows mimic Ubuntu.  Currently it only runs on 
-    windows 10 > certain version.  To run it on earlier windows version, you will need to run cygwin
-    instead.  Support can be available upon requests with detailed system information.
+    windows 10 > certain version.  To run it on earlier windows version, you will need to run 
+    cygwin instead.  Support can be available upon requests with detailed system information.
 
 ## Install windows developer environment
     Bash on Windows10
