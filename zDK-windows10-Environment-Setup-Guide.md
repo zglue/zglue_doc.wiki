@@ -6,9 +6,9 @@
 # Install windows developer environment
 ## Bash on Windows10
     setting -> update & security -> for developers. Select the developer mode
-    ![](http://101.132.142.37/ci-robot/bash-on-wsl-win10/Settings%20Update%20&%20Security%20highlited.PNG)
-    ![](http://101.132.142.37/ci-robot/bash-on-wsl-win10/Update%20&%20Security,%20For%20Developers%20highlighted.PNG)
-    ![](http://101.132.142.37/ci-robot/bash-on-wsl-win10/Developer%20Mode,%20button%20highlighted.PNG)
+    ![](blob/master/imgs/Settings%20Update%20&%20Security%20highlited.PNG)
+    ![](https://github.com/zglue/zglue_doc/blob/master/imgs/Update%20&%20Security,%20For%20Developers%20highlighted.PNG)
+    ![](imgs/Developer%20Mode,%20button%20highlighted.PNG)
 ## Enable bash
     In setting, search for windows features
     Select "Windows subsystem for linux" 
