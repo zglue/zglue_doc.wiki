@@ -6,19 +6,19 @@
 # Install windows developer environment
 ## Bash on Windows10
     setting -> update & security -> for developers. Select the developer mode
-![](https://github.com/zglue/zglue_doc/tree/master/imgs/Settings%20Update%20&%20Security%20highlited.PNG)
-![](https://github.com/zglue/zglue_doc/tree/master/imgs/Update%20&%20Security,%20For%20Developers%20highlighted.PNG)
-![](https://github.com/zglue/zglue_doc/tree/master/imgs/Developer%20Mode,%20button%20highlighted.PNG)
+![](https://github.com/zglue/zglue_doc/blob/master/imgs/Settings%20Update%20%26%20Security%20highlited.PNG)
+![](https://github.com/zglue/zglue_doc/blob/master/imgs/Update%20%26%20Security%2C%20For%20Developers%20highlighted.PNG)
+![](https://github.com/zglue/zglue_doc/blob/master/imgs/Developer%20Mode%2C%20button%20highlighted.PNG)
 ## Enable bash
     In setting, search for windows features
     Select "Windows subsystem for linux" 
-![](https://github.com/zglue/zglue_doc/tree/master/imgs/Settings,%20search%20for%20windows%20features.PNG)
-![](https://github.com/zglue/zglue_doc/tree/master/imgs/Turn%20on%20feature,%20WSL%20highlighted.PNG)
+![](https://github.com/zglue/zglue_doc/blob/master/imgs/Settings%2C%20search%20for%20windows%20features.PNG)
+![](https://github.com/zglue/zglue_doc/blob/master/imgs/Turn%20on%20feature%2C%20WSL%20highlighted.PNG)
 ## Install ubuntu
     run "cmd" in windows
     in console, type bash and enter
     When prompted, enter y 
-![Run Bash on Windows](https://github.com/zglue/zglue_doc/tree/master/imgs/bash-on-wsl-win10/Run%20Bash.PNG)
+![Run Bash on Windows](https://github.com/zglue/zglue_doc/blob/master/imgs/Run%20Bash.PNG)
 ![Configure Ubuntu](https://github.com/zglue/zglue_doc/blob/master/imgs/Configured%20Ubuntu.PNG)
 
 # In console, setup development tool
