@@ -6,13 +6,20 @@
 # Install windows developer environment
 ## Bash on Windows10
     setting -> update & security -> for developers. Select the developer mode
+    ![](http://101.132.142.37/ci-robot/bash-on-wsl-win10/Settings%20Update%20&%20Security%20highlited.PNG)
+    ![](http://101.132.142.37/ci-robot/bash-on-wsl-win10/Update%20&%20Security,%20For%20Developers%20highlighted.PNG)
+    ![](http://101.132.142.37/ci-robot/bash-on-wsl-win10/Developer%20Mode,%20button%20highlighted.PNG)
 ## Enable bash
     In setting, search for windows features
     Select "Windows subsystem for linux" 
+    ![](http://101.132.142.37/ci-robot/bash-on-wsl-win10/Settings,%20search%20for%20windows%20features.PNG)
+    ![](http://101.132.142.37/ci-robot/bash-on-wsl-win10/Turn%20on%20feature,%20WSL%20highlighted.PNG)
 ## Install ubuntu
     run "cmd" in windows
     in console, type bash and enter
     When prompted, enter y 
+    ![Run Bash on Windows](http://101.132.142.37/ci-robot/bash-on-wsl-win10/Run%20Bash.PNG)
+    ![http://101.132.142.37/ci-robot/bash-on-wsl-win10/Configured%20Ubuntu.PNG](Configure Ubuntu)
 
 # In console, setup development tool
     $sudo apt-get update
