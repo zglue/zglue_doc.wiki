@@ -26,7 +26,7 @@ _https://www.segger.com/downloads/jlink/_
 _https://www.segger.com/products/development-tools/systemview/_
 	
 	download nRF5x-Command-Line-Tools-OSX from below link
-_https://www.nordicsemi.com/eng/Products/nRF52840_
+_https://www.nordicsemi.com/Software-and-Tools/Development-Tools/nRF5-Command-Line-Tools_
 
 	$sudo tar -xvf  nRF-Command-Line-Tools_9_8_0_OSX.tar  -C /opt/
 	#Comment: maybe the nRF5x-Command-Line-Tools-OSX version had been updated, follow the latest.
