@@ -6,7 +6,7 @@
 [zDK Windows Environment Setup Guide](https://github.com/zglue/zglue_doc/wiki/zDK-windows10-Environment-Setup-Guide)
 
 
-[zDK Chicago Dev Kit quick start guide](https://github.com/zglue/zglue_doc/wiki/zDK_Chicago_Devkit_Quickstart_Guide)
+[zDK Chicago Dev Kit quick start guide](https://github.com/zglue/zglue_doc/blob/master/zDK_Chicago_Devkit_Quickstart_Guide.md)
 
 [IDE Debug Setup Guide](https://github.com/zglue/zglue_doc/wiki/How-to-create-IDE-project-for-run-time-debug)
 
@@ -15,4 +15,3 @@
 [zDK Virtual Machine Setup Guide](https://github.com/zglue/zglue_doc/wiki/zDK-Virtual-Machine-Setup-Guide)
 
 [zDK Bootloader User Guide](https://github.com/zglue/zglue_doc/wiki/zDK-bootloader-User-Guide)
-
