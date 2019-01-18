@@ -15,3 +15,5 @@
 [zDK Virtual Machine Setup Guide](https://github.com/zglue/zglue_doc/wiki/zDK-Virtual-Machine-Setup-Guide)
 
 [zDK Bootloader User Guide](https://github.com/zglue/zglue_doc/wiki/zDK-bootloader-User-Guide)
+
+[Supported Chiplets](https://github.com/zglue/zglue_doc/wiki/Supported-Chiplets)
