@@ -13,6 +13,8 @@
     In setting, search for windows features
     Select "Windows subsystem for linux" 
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/Settings%2C%20search%20for%20windows%20features.PNG)
+    or from Setting ---> Programs ---> Program and Features
+![](https://github.com/zglue/zglue_doc/blob/master/imgs/program_on_off_window_feature.png)
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/Turn%20on%20feature%2C%20WSL%20highlighted.PNG)
 ## 3. Install ubuntu
     run "cmd" in windows
