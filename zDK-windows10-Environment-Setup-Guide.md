@@ -16,6 +16,7 @@
     or from Setting ---> Programs ---> Program and Features
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/program_on_off_window_feature.png)
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/Turn%20on%20feature%2C%20WSL%20highlighted.PNG)
+![](https://github.com/zglue/zglue_doc/blob/master/imgs/linux_subsystem_on_window.png)
 ## 3. Install ubuntu
     run "cmd" in windows
     in console, type bash and enter
