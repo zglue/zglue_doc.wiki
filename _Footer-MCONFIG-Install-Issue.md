@@ -1,0 +1,1 @@
+[MCONFIG Install Issue](https://github.com/zglue/zglue_doc/wiki/MCONFIG-install-Issue-under-Mac-or-Window)
