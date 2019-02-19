@@ -42,7 +42,7 @@
     download windows version SystemView from https://www.segger.com/products/development-tools/systemview/
         install with default settings
     download nRF5x-Command-Line-Tools-Linux64  from https://www.nordicsemi.com/software-and-tools/development-tools/nrf5-command-line-tools
-        in download tab, select win46
+        in download tab, select win64
         <Insert Image>
         After you installing visual c++, a restart button will popup, DON’T RESTART
         After nRF command line tool is installed, restart.
@@ -51,10 +51,10 @@
     In cmd window, enter bash first:
     C:\Users\zglue>bash
     zglue@DESKTOP-8CGAG4O:/mnt/c/Users/zglue$
-    zglue@DESKTOP-8CGAG4O:/mnt/c/Users/zglue$sudo apt-get install libssl-dev
-    zglue@DESKTOP-8CGAG4O:/mnt/c/Users/zglue$sudo apt install srecord
-    zglue@DESKTOP-8CGAG4O:/mnt/c/Users/zglue$sudo apt install python-pip  python3-pip
-    zglue@DESKTOP-8CGAG4O:/mnt/c/Users/zglue$sudo pip install cryptography intelhex
+    zglue@DESKTOP-8CGAG4O:/mnt/c/Users/zglue$  sudo apt-get install libssl-dev
+    zglue@DESKTOP-8CGAG4O:/mnt/c/Users/zglue$  sudo apt install srecord
+    zglue@DESKTOP-8CGAG4O:/mnt/c/Users/zglue$  sudo apt install python-pip  python3-pip
+    zglue@DESKTOP-8CGAG4O:/mnt/c/Users/zglue$  sudo pip install cryptography intelhex
     Comment:
         If you see issue ,while doing ./sign_img.h, with following errors, please pip3 uninstall cryptography 
 pip3 install cryptography
