@@ -70,3 +70,5 @@ pip3 install cryptography
     $make
     $sudo make install
     $sudo ldconfig
+    Comment:
+       If there is compiling issue, please refer to [MCONFIG Install Issue Fixed](https://github.com/zglue/zglue_doc/wiki/MCONFIG-install-Issue-under-Mac-or-Window)
