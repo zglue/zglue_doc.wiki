@@ -4,37 +4,37 @@
     cygwin instead.  Support can be available upon requests with detailed system information.
 
 # Install windows developer environment
-## Bash on Windows10
+## 1. Enable Developer Mode on Windows10
     setting -> update & security -> for developers. Select the developer mode
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/Settings%20Update%20%26%20Security%20highlited.PNG)
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/Update%20%26%20Security%2C%20For%20Developers%20highlighted.PNG)
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/Developer%20Mode%2C%20button%20highlighted.PNG)
-## Enable bash
+## 2. Enable bash
     In setting, search for windows features
     Select "Windows subsystem for linux" 
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/Settings%2C%20search%20for%20windows%20features.PNG)
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/Turn%20on%20feature%2C%20WSL%20highlighted.PNG)
-## Install ubuntu
+## 3. Install ubuntu
     run "cmd" in windows
     in console, type bash and enter
     When prompted, enter y 
 ![Run Bash on Windows](https://github.com/zglue/zglue_doc/blob/master/imgs/Run%20Bash.PNG)
 ![Configure Ubuntu](https://github.com/zglue/zglue_doc/blob/master/imgs/Configured%20Ubuntu.PNG)
 
-# In console, setup development tool
+### In console, setup development tool
     $sudo apt-get update
     $sudo apt update
     $sudo apt install gcc vim-gnome git
     You may see a lot of error messages if you don’t update your apt-get and apt.
 
-# Setup cross-compilation tools
+### Setup cross-compilation tools
     $sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa
     $sudo apt-get update
     $sudo apt-get install gcc-arm-embedded
     $arm-none-eabi-gcc --version
     make sure the arm-none-eabi-gcc version  >= 7.2
 
-# Setup debug environment (J-link, Embedded Studio)
+## 4. Setup debug environment (J-link, Embedded Studio)
     download windows version J-Link driver from https://www.segger.com/downloads/jlink
         install with default settings
     download windows version Segger Embedded Studio from https://www.segger.com/downloads/embedded-studio
@@ -47,7 +47,7 @@
         After you installing visual c++, a restart button will popup, DON’T RESTART
         After nRF command line tool is installed, restart.
 
-# Setup python environment (for secure-boot signature only)
+## 5. Setup python environment (for secure-boot signature only)
     In cmd window, enter bash first:
     C:\Users\zglue>bash
     zglue@DESKTOP-8CGAG4O:/mnt/c/Users/zglue$
@@ -60,7 +60,7 @@
 pip3 install cryptography
         AttributeError: '_RSAPrivateKey' object has no attribute 'sign'
 
-# Setup kconfig-mconf environment
+## 6. Setup kconfig-mconf environment
     download kconfig-frontends-4.11.0.1.tar.bz2 from http://ymorin.is-a-geek.org/projects/kconfig-frontends
     $cd /mnt/c/Uers/<user>/Downloads
     $tar -xvf kconfig-frontends-4.11.0.1.tar.bz2
