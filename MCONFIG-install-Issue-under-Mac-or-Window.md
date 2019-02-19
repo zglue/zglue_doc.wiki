@@ -13,14 +13,15 @@
 	static const struct kconf_id *kconf_id_lookup(register const char *str, register size_t len);
 >
 
-### item 2: c ompiling Error of hconf.gperf as Below
+### item 2: compiling Error of hconf.gperf as Below
 	libs/parser/hconf.gperf:14: warni ng: junk after %% is ignored
 	, defaulting to ANSI-Cption ANSI-C
 	libs/parser/hconf.gperf:5: junk after declaration
 	Makefile:2036: recipe for target 'libs/parser/hconf.c' failed
 	make: *** [libs/parser/hconf.c] Error 1
 
-  Fixed: 
-	`sudo apt install dos2unix
+  Fixed: please run below command
+
+	sudo apt install dos2unix
 	dos2unix libs/parser/hconfig.gperf
-	make`
+	make
