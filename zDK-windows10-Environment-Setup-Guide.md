@@ -51,10 +51,10 @@
     In cmd window, enter bash first:
     C:\Users\zglue>bash
     zglue@DESKTOP-8CGAG4O:/mnt/c/Users/zglue$
-    $sudo apt-get install libssl-dev
-    $sudo apt install srecord
-    $sudo apt install python-pip  python3-pip
-    $sudo pip install cryptography intelhex
+    zglue@DESKTOP-8CGAG4O:/mnt/c/Users/zglue$sudo apt-get install libssl-dev
+    zglue@DESKTOP-8CGAG4O:/mnt/c/Users/zglue$sudo apt install srecord
+    zglue@DESKTOP-8CGAG4O:/mnt/c/Users/zglue$sudo apt install python-pip  python3-pip
+    zglue@DESKTOP-8CGAG4O:/mnt/c/Users/zglue$sudo pip install cryptography intelhex
     Comment:
         If you see issue ,while doing ./sign_img.h, with following errors, please pip3 uninstall cryptography 
 pip3 install cryptography
