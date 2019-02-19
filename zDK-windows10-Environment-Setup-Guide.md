@@ -18,7 +18,7 @@
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/Turn%20on%20feature%2C%20WSL%20highlighted.PNG)
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/linux_subsystem_on_window.png)
 ## 3. Install ubuntu
-    run "cmd" in windows
+    run "cmd" windows from Window quick start menu or "Win + R"  quick key
     in console, type bash and enter
     When prompted, enter y 
 ![Run Bash on Windows](https://github.com/zglue/zglue_doc/blob/master/imgs/Run%20Bash.PNG)
@@ -47,7 +47,7 @@
     download nRF5x-Command-Line-Tools-Linux64  from https://www.nordicsemi.com/software-and-tools/development-tools/nrf5-command-line-tools
         in download tab, select win64
         <Insert Image>
-        After you installing visual c++, a restart button will popup, DON’T RESTART
+        This software is dependent on visual studio 2017(please install firstly), a restart button will popup, DON’T RESTART
         After nRF command line tool is installed, restart.
 
 ## 5. Setup python environment (for secure-boot signature only)
