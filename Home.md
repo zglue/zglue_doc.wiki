@@ -17,3 +17,5 @@
 [zDK Bootloader User Guide](https://github.com/zglue/zglue_doc/wiki/zDK-bootloader-User-Guide)
 
 [Supported Chiplets](https://github.com/zglue/zglue_doc/wiki/Supported-Chiplets)
+
+[MCONFIG Install Issue Fixed](https://github.com/zglue/zglue_doc/wiki/MCONFIG-install-Issue-under-Mac-or-Window)
