@@ -6,7 +6,7 @@
 [zDK Windows Environment Setup Guide](https://github.com/zglue/zglue_doc/wiki/zDK-Windows-10-Environment-Setup-Guide)
 
 
-[zDK Chicago Dev Kit quick start guide](https://github.com/zglue/zglue_doc/blob/master/zDK_Chicago_Devkit_Quickstart_Guide.md)
+[zDK OmniChip Dev Kit quick start guide](https://github.com/zglue/zglue_doc/blob/master/zDK_OmniChip_Devkit_Quickstart_Guide.md)
 
 [IDE Debug Setup Guide](https://github.com/zglue/zglue_doc/wiki/How-to-create-IDE-project-for-run-time-debug)
 
