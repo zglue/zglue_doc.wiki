@@ -1,3 +1,4 @@
+[Readme](https://github.com/zglue/zglue_doc/wiki/Readme)
 
 [zDK Linux Environment Setup Guide](https://github.com/zglue/zglue_doc/wiki/zDK-Linux-Environment-Setup-Guide)
 
