@@ -1,16 +1,16 @@
 zGlue SDK document
 
 SDK Directories
-Nuttx - zGlue SDK's OS is based on open source RTOS nuttx, with other zGlue addons.  Nuttx supports modular design and has many advanced features that suits a wide range of applications.  From simple use case such as activity trackers or environment monitor, to feature rich applications such as smart watch and smart appliance. Major nuttx APIs are included in our documentation on github.  For a more complete OS API, please refer to www.nuttx.org
-	audio - added pcm encoder and fake msuci file
-	code_analysis.sh - analyze code and data size for your binary
-	configs - board configuration files
-	crypto - crypto algorithms
-	drivers - MCU peripherals, sensor driver and zGlue Smart Fabric driver
-	sign_img.sh - utility to sign your image with a private key
-	stack_analysis.py - analyze how your memory is allocated to your stack
-	external - nimBLE BLE stack in source code, secure boot, tls, systemview for debug, extra crypto library, example RSA key for secure boot. Major nimBLE APIs are included in our github documentation.  For detailed nimBLE APIs, please refer to https://mynewt.apache.org/latest/network/docs/index.html	
-apps - all kinds of examples
+Nuttx - zGlue SDK's OS is based on open source RTOS nuttx, with other zGlue addons.  Nuttx supports modular design and has many advanced features that suits a wide range of applications.  From simple use case such as activity trackers or environment monitor, to feature rich applications such as smart watch and smart appliance. Major nuttx APIs are included in our documentation on github.  For a more complete OS API, please refer to www.nuttx.org<br>
+* 	audio - added pcm encoder and fake msuci file
+* 	code_analysis.sh - analyze code and data size for your binary
+* 	configs - board configuration files
+* 	crypto - crypto algorithms
+* 	drivers - MCU peripherals, sensor driver and zGlue Smart Fabric driver
+* 	sign_img.sh - utility to sign your image with a private key
+* 	stack_analysis.py - analyze how your memory is allocated to your stack
+* 	external - nimBLE BLE stack in source code, secure boot, tls, systemview for debug, extra crypto library, example RSA key for secure boot. Major nimBLE APIs are included in our github documentation.  For detailed nimBLE APIs, please refer to https://mynewt.apache.org/latest/network/docs/index.html	
+* apps - all kinds of examples
 
 Top level documentation avaialble on github: https://github.com/zglue/zglue_doc
 wiki page for environment setup and simple examples: https://github.com/zglue/zglue_doc/wiki
