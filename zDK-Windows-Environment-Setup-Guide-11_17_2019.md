@@ -4,7 +4,13 @@ zGlue SDK can only run on Linux. So if you are a windows user, we suggest you in
 Follow this tutorial to set up "ubuntu on windows"
 https://tutorials.ubuntu.com/tutorial/tutorial-ubuntu-on-windows#0
 
+[Note]
+If you are not able to open Microsoft store to download "ubuntu on windows 10", use this link: https://docs.microsoft.com/en-us/windows/wsl/install-manual.
+ 
+[Note] If you have an error during installation, follow this link https://www.thewindowsclub.com/wslregisterdistribution-failed-with-error-0x8007019e-0x8000000d
+
 Open ubuntu on windows
+
 ![UbuntuOnWin](https://github.com/zglue/zglue_doc/blob/master/imgs/UbuntuOnWin.PNG)
 
 ## In console, setup development tool
