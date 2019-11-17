@@ -2,17 +2,15 @@
 
 ## Hardware requirements
 
-1) OmniChip dev kit connected to PC through USB
+1) OmniChip dev kit 
 2) Segger JTAG connected to 20 pin JTAG header and PC
-3) FTDI breakout board (https://www.sparkfun.com/products/9873)
+3) Micro-USB cable x 2
 
 ## Software requirements
 
 1) firmware repository (zCAD link)
-2) Nordic firmware download tools
-http://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.tools%2Fdita%2Ftools%2Fnrf5x_command_line_tools%2Fnrf5x_installation.html
-3) firmware environment setup.Please follow steps in the zDK Linux Environment Setup guide before continue
-4) Serial terminal program 
+2) firmware environment setup.Please follow steps in the zDK Linux/Windows/Mac Environment Setup guide depending on your computer OS.
+3) Serial terminal program 
 download Tera Term From https://osdn.net/projects/ttssh2/ (Windows only)
 
 ## Firmware Download procedure
