@@ -23,6 +23,20 @@ Go to the website https://www.segger.com/downloads/jlink#J-LinkSoftwareAndDocume
 ### Download nRF5x-Command-Line-Tools for windows.
 https://www.nordicsemi.com/Software-and-tools/Development-Tools/nRF-Command-Line-Tools/Download#infotabs
 
+## Setup kconfig-mconf environment
+    download kconfig-frontends-4.11.0.1.tar.bz2 from http://ymorin.is-a-geek.org/projects/kconfig-frontends
+    $cd /mnt/c/Uers/<user>/Downloads
+    $tar -xvf kconfig-frontends-4.11.0.1.tar.bz2
+    $cd kconfig-frontends-4.11.0.1
+    $sudo apt install flex bison gperf  libncurses-dev ncurses-dev libncurses5-dev libncursesw5-dev
+    $./configure
+    $make
+    $sudo make install
+    $sudo ldconfig
+    Comment:
+       If there is compiling issue, please refer to [MCONFIG Install Issue Fixed](https://github.com/zglue/zglue_doc/wiki/MCONFIG-install-Issue-under-Mac-or-Window)
+
+
 # 2. Download zGlue SDK. The downloaded file will be zgluesdk.tar.gz.
 
 ![](https://user-images.githubusercontent.com/28273803/69004187-deede900-08c3-11ea-81a0-6e2d8b0da4a0.PNG)
