@@ -29,12 +29,13 @@ Go to the website https://www.segger.com/downloads/jlink#J-LinkSoftwareAndDocume
 https://www.nordicsemi.com/Software-and-tools/Development-Tools/nRF-Command-Line-Tools/Download#infotabs
 
 ## Setup kconfig-mconf environment
-    download kconfig-frontends-4.11.0.1.tar.bz2 from http://ymorin.is-a-geek.org/projects/kconfig-frontends
+    download kconfig-frontends-4.11.0.1.tar.bz2 from https://bitbucket.org/nuttx/tools/downloads/
     $cd /mnt/c/Uers/<user>/Downloads
-    $tar -xvf kconfig-frontends-4.11.0.1.tar.bz2
+    $sudo tar -xvf kconfig-frontends-4.11.0.1.tar.bz2
     $cd kconfig-frontends-4.11.0.1
     $sudo apt install flex bison gperf  libncurses-dev ncurses-dev libncurses5-dev libncursesw5-dev
-    $./configure
+    $sudo ./configure
+    $sudo apt install make
     $make
     $sudo make install
     $sudo ldconfig
