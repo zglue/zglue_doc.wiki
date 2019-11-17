@@ -18,12 +18,13 @@
 download Tera Term From https://osdn.net/projects/ttssh2/ (Windows only)
 
 ## Hardware setup
-1) Connect two Micro-USB cable to the computer as shown below.
+Omnichip Devkit contains two main chips. One is nRF52840 and the other is OmniChip. Inside the OmniChip, there are 7 chips and one of them is nRF52832. The red circle connector is for nRF52840 port and blue circle connector is for nRF52832 port.
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/InkedOmniChip_devkit_LI.jpg)
-2) Press button 2 for two seconds and you should see four LEDs light up.
+1) Connect Micro-USB cable to the computer.
+2) Press button 2 for two seconds and you should see four LEDs light up. If you don't see four LEDs light up, please connect nRF52840 port to the computer directly without USB hub.
 
 ## Terminal setup
-Open Tera term or other UART terminal. Set up the terminal program with the following settings
+Open Tera term or other UART terminal and make sure your open the port for nRF52832 port. Set up the terminal program with the following settings
 
 ![tera_term_setting](https://github.com/zglue/zglue_doc/blob/master/zmodem_option/tera_term_setting.png)
 
