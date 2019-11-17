@@ -40,11 +40,6 @@ Below is an example when using "ubuntu on windows". Chicago_repo is the folder t
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/Repo_dir.PNG)
 ```
 
-## Building examples
-
-Please be in the top directory of the firmware folder.Compiled firmware
-outputs nuttx.hex and nuttx.bin are located in the /nuttx folder
-
 ## Example 1 : Blinky
 
 Description : This example blinks the LED2 of the zglue smartfabric.  
