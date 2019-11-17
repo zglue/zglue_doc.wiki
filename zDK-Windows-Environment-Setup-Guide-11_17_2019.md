@@ -9,10 +9,6 @@ If you are not able to open Microsoft store to download "ubuntu on windows 10", 
  
 [Note] If you have an error during installation, follow this link https://www.thewindowsclub.com/wslregisterdistribution-failed-with-error-0x8007019e-0x8000000d
 
-Open ubuntu on windows
-
-![UbuntuOnWin](https://github.com/zglue/zglue_doc/blob/master/imgs/UbuntuOnWin.PNG)
-
 ## In console, setup development tool
     $sudo apt-get update
     $sudo apt update
