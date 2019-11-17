@@ -1,37 +1,40 @@
 # zDK OmniChip Dev kit quick start guide
 
-## Hardware requirements
+## System requirements.
+
+### Hardware requirements
 
 1) OmniChip dev kit 
 2) Segger JTAG connected to 20 pin JTAG header and PC
 3) Micro-USB cable x 2
 
-## Software requirements
+### Software requirements
 
-1) firmware repository (zCAD link)
-2) firmware environment setup.Please follow steps in the zDK Linux/Windows/Mac Environment Setup guide depending on your computer OS.
+1) zGlue firmware(zDK) 
+2) firmware environment setup. Please follow steps in the zDK Linux/Windows/Mac Environment Setup guide depending on your computer OS.
 3) Serial terminal program 
 download Tera Term From https://osdn.net/projects/ttssh2/ (Windows only)
 
-## Firmware Download procedure
+## Hardware setup
+1) Connect two Micro-USB cable to the computer as shown below.
+2) Press button 2 for two seconds and you should see four LEDs light up.
 
-Follow the installation and setup from step 2 in software requirements. Following are commands to download firmware
-
-```shell
-$ nrfjprog -e
-$ nrfjprog -f NRF52 --program FW_File_name.hex
-$ nrfjprog -r
-```
-
-## Terminal setup and settings
-
-1) Connect pin UART_RX from the devkit to TXD pin of the FTDI breakout board
-2) Connect ping UART_TX from the devkit to the RXD pin of the FTDI breakout board
-
-Set up the terminal program with the following settings
+## Terminal setup
+Open Tera term or other UART terminal. Set up the terminal program with the following settings
 
 ![tera_term_setting](https://github.com/zglue/zglue_doc/blob/master/zmodem_option/tera_term_setting.png)
 
+## Compile
+zGlue has 4 examples for users to start the development.
+1. Blinky
+2. Hello world
+3. BLE example
+4. Sensor application
+
+To build an example, please be in the top directory of the firmware folder.Compiled firmware outputs nuttx.hex and nuttx.bin are located in the /nuttx folder
+Below is an example when using "ubuntu on windows"
+![](https://github.com/zglue/zglue_doc/blob/master/imgs/Repo_dir.PNG)
+```
 
 ## Building examples
 
@@ -322,4 +325,11 @@ Green Sample:   0x4
 IRSample:       0x33e
 Red Sample:     0xf
 ```
+## Firmware Download procedure
 
+Follow the installation and setup from step 2 in software requirements. Following are commands to download firmware
+
+```shell
+$ nrfjprog -e
+$ nrfjprog -f NRF52 --program FW_File_name.hex
+$ nrfjprog -r
