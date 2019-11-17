@@ -28,7 +28,7 @@ Open Tera term or other UART terminal and make sure your open the port for nRF52
 
 ![tera_term_setting](https://github.com/zglue/zglue_doc/blob/master/zmodem_option/tera_term_setting.png)
 
-## Compile
+## zGlue SDK introduction.
 zGlue has 4 examples for users to start the development.
 1. Blinky
 2. Hello world
