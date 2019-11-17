@@ -18,8 +18,10 @@ https://tutorials.ubuntu.com/tutorial/tutorial-ubuntu-on-windows#0
     make sure the arm-none-eabi-gcc version  >= 7.2
 
 ## Setup debug environment 
-    ### download windows version J-Link driver
+### Download windows version J-Link driver
 Go to the website https://www.segger.com/downloads/jlink#J-LinkSoftwareAndDocumentationPackBeta and search the keyword "J-Link Software and Documentation pack for Windows". Download it and install with default settings
+### Download nRF5x-Command-Line-Tools for windows.
+https://www.nordicsemi.com/Software-and-tools/Development-Tools/nRF-Command-Line-Tools/Download#infotabs
 
 # 2. Download zGlue SDK. The downloaded file will be zgluesdk.tar.gz.
 
