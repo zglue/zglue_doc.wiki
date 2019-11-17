@@ -1,8 +1,11 @@
-# 1. Environment setup
+# Environment setup
 ## Install Ubuntu-on-windows 
 zGlue SDK can only run on Linux. So if you are a windows user, we suggest you install a Linux subsystem under windows 10.
 Follow this tutorial to set up "ubuntu on windows"
 https://tutorials.ubuntu.com/tutorial/tutorial-ubuntu-on-windows#0
+
+Open ubuntu on windows
+![UbuntuOnWin](https://github.com/zglue/zglue_doc/blob/master/imgs/UbuntuOnWin.PNG)
 
 ## In console, setup development tool
     $sudo apt-get update
@@ -37,7 +40,5 @@ https://www.nordicsemi.com/Software-and-tools/Development-Tools/nRF-Command-Line
        If there is compiling issue, please refer to [MCONFIG Install Issue Fixed](https://github.com/zglue/zglue_doc/wiki/MCONFIG-install-Issue-under-Mac-or-Window)
 
 
-# 2. Download zGlue SDK. The downloaded file will be zgluesdk.tar.gz.
 
-![](https://user-images.githubusercontent.com/28273803/69004187-deede900-08c3-11ea-81a0-6e2d8b0da4a0.PNG)
 
