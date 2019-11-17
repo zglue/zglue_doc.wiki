@@ -1,5 +1,7 @@
 # zDK OmniChip Dev kit quick start guide
 
+
+
 ## System requirements.
 
 ### Hardware requirements
@@ -17,6 +19,7 @@ download Tera Term From https://osdn.net/projects/ttssh2/ (Windows only)
 
 ## Hardware setup
 1) Connect two Micro-USB cable to the computer as shown below.
+![](https://github.com/zglue/zglue_doc/blob/master/imgs/InkedOmniChip_devkit_LI.jpg)
 2) Press button 2 for two seconds and you should see four LEDs light up.
 
 ## Terminal setup
@@ -31,8 +34,8 @@ zGlue has 4 examples for users to start the development.
 3. BLE example
 4. Sensor application
 
-To build an example, please be in the top directory of the firmware folder.Compiled firmware outputs nuttx.hex and nuttx.bin are located in the /nuttx folder
-Below is an example when using "ubuntu on windows"
+To build an example, please be in the top directory of the firmware folder.Compiled firmware outputs nuttx.hex and nuttx.bin are located in the /nuttx folder.
+Below is an example when using "ubuntu on windows". Chicago_repo is the folder that I created and there are two sub-folders, apps and nuttx. apps folder contains the application code and nuttx folder contains the OS, drivers, etc... 
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/Repo_dir.PNG)
 ```
 
