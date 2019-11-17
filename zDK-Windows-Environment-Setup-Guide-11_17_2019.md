@@ -36,7 +36,7 @@ https://www.nordicsemi.com/Software-and-tools/Development-Tools/nRF-Command-Line
     $sudo apt install flex bison gperf  libncurses-dev ncurses-dev libncurses5-dev libncursesw5-dev
     $sudo ./configure
     $sudo apt install make
-    $make
+    $sudo make
     $sudo make install
     $sudo ldconfig
     Comment:
