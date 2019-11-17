@@ -39,10 +39,9 @@ To build an example, please be in the top directory of the firmware folder. Comp
 Below is an example when using "ubuntu on windows". Chicago_repo is the folder that I created and there are two sub-folders, apps and nuttx. apps folder contains the application code and nuttx folder contains the OS, drivers, etc... In this example, Chicago_repo is the top directory of the firmware folder.
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/Repo_dir.PNG)
 ## Example 1 : Blinky
+Description : This example blinks the LED2 of the zglue smartfabric.
 
 ```
-
-Description : This example blinks the LED2 of the zglue smartfabric.  
 If you are running on Linux:
 ```shell
 $cd nuttx/configs/zglue_zeus2_chicago_MPW_LGA_V2
