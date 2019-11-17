@@ -35,7 +35,7 @@ zGlue has 4 examples for users to start the development.
 3. BLE example
 4. Sensor application
 
-To build an example, please be in the top directory of the firmware folder.Compiled firmware outputs nuttx.hex and nuttx.bin are located in the /nuttx folder.
+To build an example, please be in the top directory of the firmware folder. Compiled firmware outputs nuttx.hex and nuttx.bin are located in the /nuttx folder.
 Below is an example when using "ubuntu on windows". Chicago_repo is the folder that I created and there are two sub-folders, apps and nuttx. apps folder contains the application code and nuttx folder contains the OS, drivers, etc... In this example, Chicago_repo is the top directory of the firmware folder.
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/Repo_dir.PNG)
 ```
