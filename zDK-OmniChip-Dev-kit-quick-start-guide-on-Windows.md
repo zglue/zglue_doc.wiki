@@ -1,6 +1,7 @@
 ## 1. Environment setup
+### Install Ubuntu-on-windows 
 zGlue SDK can only run on Linux. So if you are a windows user, we suggest you install a Linux subsystem under windows 10.
-Follow this tutorial to set up "ubuntu on windwos"
+Follow this tutorial to set up "ubuntu on windows"
 https://tutorials.ubuntu.com/tutorial/tutorial-ubuntu-on-windows#0
 
 ### In console, setup development tool
