@@ -20,7 +20,7 @@ download Tera Term From https://osdn.net/projects/ttssh2/ (Windows only)
 ## Hardware setup
 Omnichip Devkit contains two main chips. One is nRF52840 and the other is OmniChip. Inside the OmniChip, there are 7 chips and one of them is nRF52832. The red circle connector is for nRF52840 port and blue circle connector is for nRF52832 port.
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/InkedOmniChip_devkit_LI.jpg)
-1) Connect Micro-USB cable to the computer.
+1) Connect two Micro-USB cable to the computer.
 2) Press button 2 for two seconds and you should see four LEDs light up. If you don't see four LEDs light up, please connect nRF52840 port to the computer directly without USB hub.
 
 ## Terminal setup
@@ -36,7 +36,7 @@ zGlue has 4 examples for users to start the development.
 4. Sensor application
 
 To build an example, please be in the top directory of the firmware folder.Compiled firmware outputs nuttx.hex and nuttx.bin are located in the /nuttx folder.
-Below is an example when using "ubuntu on windows". Chicago_repo is the folder that I created and there are two sub-folders, apps and nuttx. apps folder contains the application code and nuttx folder contains the OS, drivers, etc... 
+Below is an example when using "ubuntu on windows". Chicago_repo is the folder that I created and there are two sub-folders, apps and nuttx. apps folder contains the application code and nuttx folder contains the OS, drivers, etc... In this example, Chicago_repo is the top directory of the firmware folder.
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/Repo_dir.PNG)
 ```
 
