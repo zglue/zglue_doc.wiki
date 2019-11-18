@@ -14,6 +14,8 @@
 
 1) zGlue firmware(zDK). 
 2) firmware environment setup. Please follow steps in the zDK Linux/Windows/Mac Environment Setup guide depending on your computer OS.
+Ex. For ubuntu on windows users, follow this
+https://github.com/zglue/zglue_doc/wiki/zDK-Windows-Environment-Setup-Guide-11_17_2019
 3) Serial terminal program 
 download Tera Term From https://osdn.net/projects/ttssh2/ (Windows only)
 
