@@ -17,13 +17,15 @@
 3) Serial terminal program 
 download Tera Term From https://osdn.net/projects/ttssh2/ (Windows only)
 
+## Setup.
+
 ### zGlue firmware downloading from zGlue website
 1) Log in to zGlue ChipBuilder https://chipbuilder.zglue.com/ . Download zGlue SDK shown below. 
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/CB_SDK_LINK.PNG)
 2) The downloaded file will be zgluesdk.tar.gz. Create a folder, ex. zgluesdk and decompress the file.
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/zglue_tar.PNG)
 
-## Hardware setup
+### Hardware setup
 Omnichip Devkit contains two main chips. One is nRF52840 and the other is OmniChip. Inside the OmniChip, there are 7 chips and one of them is nRF52832. The red circle connector is for nRF52840 port and blue circle connector is for nRF52832 port.
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/InkedOmniChip_devkit_LI.jpg)
 1) Connect two Micro-USB cable to the computer.
@@ -31,7 +33,7 @@ Omnichip Devkit contains two main chips. One is nRF52840 and the other is OmniCh
 
 
 
-## Terminal setup
+### Terminal setup
 Open Tera term or other UART terminal and make sure your open the port for nRF52832 port. Set up the terminal program with the following settings
 
 ![tera_term_setting](https://github.com/zglue/zglue_doc/blob/master/zmodem_option/tera_term_setting.png)
