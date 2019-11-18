@@ -18,7 +18,7 @@
 download Tera Term From https://osdn.net/projects/ttssh2/ (Windows only)
 
 ### zGlue firmware downloading from zGlue website
-1) Log in to zGlue ChipBuilder https://chipbuilder.zglue.com/ . Download zGlue SDK shown as below 
+1) Log in to zGlue ChipBuilder https://chipbuilder.zglue.com/ . Download zGlue SDK shown below. 
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/CB_SDK_LINK.PNG)
 2) The downloaded file will be zgluesdk.tar.gz. Create a folder, ex. zgluesdk and decompress the file.
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/zglue_tar.PNG)
