@@ -53,7 +53,6 @@ Compiled firmware outputs nuttx.hex and nuttx.bin are located in the /nuttx fold
 ## Example 1 : Blinky
 Description : This example blinks the LED2 of the zglue smartfabric.
 
-```
 If you are running on Linux or ubuntu on windows10:
 ```shell
 $cd nuttx/configs/zglue_zeus2_chicago_MPW_LGA_V2
