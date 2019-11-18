@@ -52,7 +52,7 @@ Compiled firmware outputs nuttx.hex and nuttx.bin are located in the /nuttx fold
 Description : This example blinks the LED2 of the zglue smartfabric.
 
 ```
-If you are running on Linux:
+If you are running on Linux or ubuntu on windows10:
 ```shell
 $cd nuttx/configs/zglue_zeus2_chicago_MPW_LGA_V2
 $make blinky
@@ -66,13 +66,6 @@ $make distclean
 $./tools/configure.sh -m -a ../apps zglue_zeus2_chicago_MPW_LGA_V2/blinky
 $make -j 4
 ```
-elseif you are running on windows10
-```shell
-$cd nuttx
-$make distclean
-$./tools/configure.sh -u -a ../apps zglue_zeus2_chicago_MPW_LGA_V2/blinky
-$make -j 4
-```
 The example files are in apps/examples/blinky_zglue/  
 
 Burn image on nRF52832 (ZiP) through JTAG programmer.
@@ -84,7 +77,7 @@ $ nrfjprog -r
 
 ## Example 2 : hello world
 Description : This example prints "Hello world" on the UART terminal.  
-If you are running on Linux:
+If you are running on Linux or ubuntu on windows:
 ```shell
 $cd nuttx/configs/zglue_zeus2_chicago_MPW_LGA_V2/
 $make hello
@@ -98,13 +91,7 @@ $make distclean
 $./tools/configure.sh -m -a ../apps zglue_zeus2_chicago_MPW_LGA_V2/hello
 $make -j 4
 ```
-elseif you are running on windows10
-```shell
-$cd nuttx
-$make distclean
-$./tools/configure.sh -u -a ../apps zglue_zeus2_chicago_MPW_LGA_V2/hello
-$make -j 4
-```
+
 The example files are in apps/examples/hello/  
 
 Burn image on nRF52832 (ZiP) through JTAG programmer.
@@ -119,7 +106,7 @@ $ nrfjprog -r
 Description : This example uses the BLE with nimble stack and
 shows the ble uart profile. The BLE device name is 'Z_nimble_uart'
 Data sent on terminal will be shown in BLE and vice versa.  
-If you are running on Linux
+If you are running on Linux or ubuntu on windows
 ```shell
 $cd nuttx/configs/zglue_zeus2_chicago_MPW_LGA_V2
 $make nimble_uart
@@ -131,13 +118,6 @@ elseif you are running on MacOS
 $cd nuttx
 $make distclean
 $./tools/configure.sh -m -a ../apps zglue_zeus2_chicago_MPW_LGA_V2/nimble_uart
-$make -j 4
-```
-elseif you are running on windows10
-```shell
-$cd nuttx
-$make distclean
-$./tools/configure.sh -u -a ../apps zglue_zeus2_chicago_MPW_LGA_V2/nimble_uart
 $make -j 4
 ```
 The example files are in apps/examples/ble_app_uart/  
@@ -165,7 +145,7 @@ launch other applications. Application include
 5) TMP108 TI temperature sensor
 6) BQ25120 TI pmic
 
-if you are running on Linux
+if you are running on Linux or ubuntu on windows
 ```shell
 $cd nuttx/configs/zglue_zeus2_chicago_MPW_LGA_V2
 $make nsh_chicago++
@@ -177,13 +157,6 @@ elseif you are running on MacOS
 $cd nuttx
 $make distclean
 $./tools/configure.sh -m -a ../apps zglue_zeus2_chicago_MPW_LGA_V2/nsh_chicago++
-$make
-```
-elseif you are running on windows10
-```shell
-$cd nuttx
-$make distclean
-$./tools/configure.sh -u -a ../apps zglue_zeus2_chicago_MPW_LGA_V2/nsh_chicago++
 $make
 ```
 The example files are in apps/examples/nsh/  
