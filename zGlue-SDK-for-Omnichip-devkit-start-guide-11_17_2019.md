@@ -51,6 +51,7 @@ To build an example, please be in the top directory of the firmware folder.
 Below is an example when using "ubuntu on windows". zgluesdk is the top directory in this case and there are two sub-folders, apps and nuttx. apps folder contains the application code and nuttx folder contains the OS, drivers, etc... 
 ![](https://github.com/zglue/zglue_doc/blob/master/imgs/Nuttx_tree.PNG)
 Compiled firmware outputs nuttx.hex and nuttx.bin are located in the /nuttx folder.
+[Note] If you use "Ubuntu on windows". When downloading nuttx.hex into devkit, please use windows cmd line to access the directory instead of "ubuntu terminal"
 
 ## Example 1 : Blinky
 Description : This example blinks the LED2 of the zglue smartfabric.
