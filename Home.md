@@ -6,7 +6,7 @@
 
 [zDK-Windows-Environment-Setup-Guide](https://github.com/zglue/zglue_doc/wiki/zDK-Windows-Environment-Setup-Guide)
 
-[zGlue-SDK-for-Omnichip-devkit-start-guide-11_17_2019](https://github.com/zglue/zglue_doc/wiki/zGlue-SDK-for-Omnichip-devkit-start-guide-11_17_2019)
+[zGlue-SDK-for-Omnichip-devkit-start-guide-11_17_2019](https://github.com/zglue/zglue_doc/wiki/zGlue-SDK-for-Omnichip-devkit-v1-start-guide-11_17_2019) 
 
 [zDK OmniChip Dev Kit quick start guide](https://github.com/zglue/zglue_doc/blob/master/zDK_OmniChip_Devkit_Quickstart_Guide.md)
 
