@@ -4,8 +4,6 @@
 
 [zDK Mac Environment Setup Guide](https://github.com/zglue/zglue_doc/wiki/zDK-Mac-Environment-Setup-Guide)
 
-[zDK Windows Environment Setup Guide](https://github.com/zglue/zglue_doc/wiki/zDK-Windows-10-Environment-Setup-Guide)
-
 [zDK-Windows-Environment-Setup-Guide-11_17_2019](https://github.com/zglue/zglue_doc/wiki/zDK-Windows-Environment-Setup-Guide-11_17_2019)
 
 [zGlue-SDK-for-Omnichip-devkit-start-guide-11_17_2019](https://github.com/zglue/zglue_doc/wiki/zGlue-SDK-for-Omnichip-devkit-start-guide-11_17_2019)
